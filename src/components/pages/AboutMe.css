@@ -1,0 +1,45 @@
+.about-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  padding: 2rem;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(54, 201, 138, 0.08);
+  transition: box-shadow 0.2s, transform 0.2s;
+  animation: fadeIn 1s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about-title {
+  color: #032f12;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  animation: fadeInDown 0.8s;
+}
+
+.about-desc {
+  color: #333;
+  font-size: 1.1rem;
+  text-align: center;
+  max-width: 600px;
+  margin-bottom: 1rem;
+}

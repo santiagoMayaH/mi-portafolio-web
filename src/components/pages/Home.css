@@ -1,0 +1,38 @@
+.home-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  padding: 2rem;
+  background: #f7faf9;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(54, 201, 138, 0.08);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.home-title {
+  color: #032f12;
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  animation: fadeInDown 0.8s;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.home-desc {
+  color: #333;
+  font-size: 1.1rem;
+  text-align: center;
+  max-width: 500px;
+}
