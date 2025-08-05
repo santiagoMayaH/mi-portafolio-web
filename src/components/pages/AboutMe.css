@@ -2,8 +2,8 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  min-height: 60vh;
+  /* justify-content: center; */
+  min-height: 86vh;
   padding: 2rem;
   background: #f9f9f9;
   border-radius: 12px;
@@ -40,6 +40,39 @@
   color: #333;
   font-size: 1.1rem;
   text-align: center;
-  max-width: 600px;
+  max-width: 732px;
   margin-bottom: 1rem;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 732px;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.info-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(54, 201, 138, 0.12);
+  padding: 1.5rem;
+  max-width: 320px;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.card-title {
+  font-size: 1.3rem;
+  color: #032f12;
+  margin-bottom: 0.7rem;
+  text-align: center;
+}
+
+.card-content {
+  color: #333;
+  font-size: 1rem;
+  text-align: center;
 }

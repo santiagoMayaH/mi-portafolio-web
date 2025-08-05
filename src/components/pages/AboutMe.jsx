@@ -6,13 +6,31 @@ export const AboutMe = () => {
       <section>
         <h1 className="about-title">Sobre mí</h1>
         <p className="about-desc">
-          ¡Hola! Mi nombre es Santiago. Soy un desarrollador web apasionado por la tecnología y el aprendizaje constante.
-          Me gusta crear aplicaciones útiles y atractivas, y siempre busco mejorar mis habilidades en programación.
+          Soy estudiante de Análisis y Desarrollo de Software apasionado por la programación y el aprendizaje continuo. Me interesa, especialmente, el desarrollo backend y la inteligencia artificial. Disfruto trabajar en proyectos personales donde puedo aplicar lo que aprendo, explorar nuevas tecnologías y resolver problemas reales o para practicar.
+          <br /><br />
+          Actualmente estoy construyendo mi portafolio y aprendiendo tecnologías como React, Node.js y bases de datos relacionales y no relacionales. Me motiva seguir creciendo como desarrollador, aportar en diferentes proyectos y aprender continuamente.
         </p>
-        <p className="about-desc">
-          Disfruto trabajar en equipo, compartir conocimientos y enfrentar nuevos retos.
-          En mi tiempo libre, me gusta leer, practicar deportes y explorar nuevas herramientas tecnológicas.
-        </p>
+        
+        <div className="cards-container">
+          <div className="info-card">
+            <h2 className="card-title">🛠 Tecnologías favoritas</h2>
+            <p className="card-content">
+              React, Express.js, JavaScript, MariaDB
+            </p>
+          </div>
+          <div className="info-card">
+            <h2 className="card-title">🎯 Objetivo</h2>
+            <p className="card-content">
+              Convertirme en desarrollador backend con enfoque en IA
+            </p>
+          </div>
+          <div className="info-card">
+            <h2 className="card-title">💡 Habilidades personales</h2>
+            <p className="card-content">
+              Autodidacta, perseverante, buen manejo del tiempo
+            </p>
+          </div>
+        </div>
       </section>
     </main>
   );

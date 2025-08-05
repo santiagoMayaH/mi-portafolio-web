@@ -4,7 +4,7 @@ import { Navbar } from "./Navbar";
 export const Header = () => {
   return (
     <header> 
-      <h1>My React App</h1>
+      <h1>Santiago Maya's portafolio</h1>
       <Navbar>
         <ItemNavbar itemName="Home" to="/" />
         <ItemNavbar itemName="About me" to="/about" />
